@@ -1,0 +1,16 @@
+*
+browser=chrome
+url = *****
+
+*LoginPage
+usernameOrEmail = *****
+password = *****
+
+*SurveyPage
+surveyName = TestName
+surveySurname = TestSurname
+surveyProduct = TestProduct
+surveySport = koszykowka
+surveyDate = 20-03-2026
+surveyBrand = adidas
+surveyComment = TestComment
